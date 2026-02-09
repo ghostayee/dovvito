@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPPP Platform - People, Planet, Prosperity, Peace</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <h1> PPPP</h1>
+                <p>People • Planet • Prosperity • Peace</p>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-header" onclick="toggleDropdown('pppp-sections')">
+                    PPPP Sections
+                    <span id="pppp-sections-arrow">▼</span>
+                </div>
+                <div class="nav-dropdown" id="pppp-sections">
+                    <div class="nav-subheader"> People</div>
+                    <div class="nav-description">Empowering communities through education, health, and social
+                        development</div>
+                    <a href="#" class="nav-item">Education & Health Programs</a>
+                    <a href="#" class="nav-item">Youth Empowerment Initiatives</a>
+                    <a href="#" class="nav-item">Cultural Heritage Preservation</a>
+                    <a href="#" class="nav-item">Community Development</a>
+                    <a href="#" class="nav-item">Digital Literacy</a>
+                    <a href="#" class="nav-item">Women Empowerment</a>
+                    <a href="#" class="nav-item">Skills Training Programs</a>
+
+                    <div class="nav-subheader"> Planet</div>
+                    <div class="nav-description">Protecting our environment through sustainable innovation and
+                        conservation</div>
+                    <a href="#" class="nav-item">Marine Conservation Projects</a>
+                    <a href="#" class="nav-item">Renewable Energy Solutions</a>
+                    <a href="#" class="nav-item">Plastic Waste Reduction</a>
+                    <a href="#" class="nav-item">Climate Change Mitigation</a>
+                    <a href="#" class="nav-item">Biodiversity Protection</a>
+                    <a href="#" class="nav-item">Carbon Footprint Reduction</a>
+                    <a href="#" class="nav-item">Sustainable Agriculture</a>
+                    <a href="#" class="nav-item">Water Conservation</a>
+
+                    <div class="nav-subheader"> Prosperity</div>
+                    <div class="nav-description">Creating economic opportunities while maintaining sustainability</div>
+                    <a href="#" class="nav-item">Green Startups Incubation</a>
+                    <a href="#" class="nav-item">SDG Innovation Labs</a>
+                    <a href="#" class="nav-item">Sustainable Finance</a>
+                    <a href="#" class="nav-item">Circular Economy Models</a>
+                    <a href="#" class="nav-item">Social Entrepreneurship</a>
+                    <a href="#" class="nav-item">Impact Investment</a>
+                    <a href="#" class="nav-item">Green Technology Transfer</a>
+
+                    <div class="nav-subheader"> Peace</div>
+                    <div class="nav-description">Building bridges for global harmony and understanding</div>
+                    <a href="#" class="nav-item">Global Citizenship Programs</a>
+                    <a href="#" class="nav-item">Conflict Resolution Training</a>
+                    <a href="#" class="nav-item">Human Rights Advocacy</a>
+                    <a href="#" class="nav-item">Intercultural Dialogue</a>
+                    <a href="#" class="nav-item">Peace Education</a>
+                    <a href="#" class="nav-item">Diplomatic Relations</a>
+                    <a href="#" class="nav-item">Social Justice Initiatives</a>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-header" onclick="toggleDropdown('resources')">
+                    Resources & Tools
+                    <span id="resources-arrow">▼</span>
+                </div>
+                <div class="nav-dropdown" id="resources">
+                    <a href="#" class="nav-item">eBook Generator</a>
+                    <a href="#" class="nav-item">Impact Dashboard</a>
+                    <a href="#" class="nav-item">SDG Tracker</a>
+                    <a href="#" class="nav-item">Global Network</a>
+                    <a href="#" class="nav-item">Progress Reports</a>
+                    <a href="#" class="nav-item">Research Database</a>
+                    <a href="#" class="nav-item">Innovation Hub</a>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-header" onclick="toggleDropdown('partnerships')">
+                    Global Partnerships
+                    <span id="partnerships-arrow">▼</span>
+                </div>
+                <div class="nav-dropdown" id="partnerships">
+                    <div class="nav-subheader">🇺🇳 International Organizations</div>
+                    <div class="nav-description">Collaborating with global institutions for sustainable development
+                    </div>
+                    <a href="#" class="nav-item">UN Sustainable Development Goals</a>
+                    <a href="#" class="nav-item">UNESCO Education Programs</a>
+                    <a href="#" class="nav-item">WHO Health Initiatives</a>
+                    <a href="#" class="nav-item">UNEP Environmental Projects</a>
+                    <a href="#" class="nav-item">World Bank Development</a>
+
+                    <div class="nav-subheader">Government Bodies</div>
+                    <div class="nav-description">Working with national and local governments worldwide</div>
+                    <a href="#" class="nav-item">European Union Partnership</a>
+                    <a href="#" class="nav-item">Asia-Pacific Cooperation</a>
+                    <a href="#" class="nav-item">African Union Collaboration</a>
+                    <a href="#" class="nav-item">Americas Regional Programs</a>
+                    <a href="#" class="nav-item">Local Government Networks</a>
+
+                    <div class="nav-subheader">Corporate Partners</div>
+                    <div class="nav-description">Strategic alliances with forward-thinking companies</div>
+                    <a href="#" class="nav-item">Tech Giants Alliance</a>
+                    <a href="#" class="nav-item">Green Energy Companies</a>
+                    <a href="#" class="nav-item">Sustainable Manufacturing</a>
+                    <a href="#" class="nav-item">Financial Institutions</a>
+                    <a href="#" class="nav-item">Social Impact Enterprises</a>
+
+                    <div class="nav-subheader">🎓 Academic Institutions</div>
+                    <div class="nav-description">Research and education partnerships with leading universities</div>
+                    <a href="#" class="nav-item">MIT Sustainability Lab</a>
+                    <a href="#" class="nav-item">Stanford Social Innovation</a>
+                    <a href="#" class="nav-item">Oxford Environmental Institute</a>
+                    <a href="#" class="nav-item">Global University Network</a>
+                    <a href="#" class="nav-item">Research Collaboration Hub</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- ... keep existing code (Top Navigation, Hero Section, eBook Generator, Statistics, Feedback, CTA, Footer remain the same) ... -->
+            <!-- Top Navigation -->
+            <div class="top-nav">
+                <div class="top-nav-links">
+                    <a href="#"> Home</a>
+                    <a href="#"> About PPPP</a>
+                    <a href="#"> Our Mission</a>
+                    <a href="#"> Get Involved</a>
+                    <a href="#"> News</a>
+                    <a href="#"> Contact</a>
+                </div>
+                <input type="text" class="search-box" placeholder="Search PPPP resources...">
+            </div>
+
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <h1>PPPP Platform</h1>
+                <p>Uniting People, Planet, Prosperity & Peace through Sustainable Innovation</p>
+                <p style="font-size: 16px; opacity: 0.9;">Building a sustainable future through marine conservation,
+                    renewable energy, and global collaboration</p>
+            </div>
+
+            <!-- eBook Generator Section -->
+            <div class="content-section ebook-generator">
+                <h2 style="text-align: center; color: #0077be; margin-bottom: 30px; font-size: 28px;">
+                    Interactive eBook Generator
+                </h2>
+                <p style="text-align: center; margin-bottom: 30px; color: #666; font-size: 16px;">
+                    Generate personalized sustainability eBooks tailored to your interests and region
+                </p>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="pppp-topic" Select PPPP Topic</label>
+                        <select id="pppp-topic">
+                            <option value="">Choose your focus area...</option>
+                            <option value="ITEG">ITEG – Rotor Technology</option>
+                            <option value="MBGC">MBGC – Biogas Solutions</option>
+                            <option value="PBRC">PBRC – Micro Algae Research</option>
+                            <option value="SIDR">SIDR – Agro & Sport Innovation</option>
+                            <option value="SDGC">SDGC – Water Desalination</option>
+                            <option value="GSMF">GSMF – Separation Technology</option>
+                            <option value="GFSS">GFSS – EMG Separation</option>
+                            <option value="PCRR">PCRR – Recovery & Resilience</option>
+                        </select>
+                    </div><br>
+
+                    <div class="form-group">
+                        <label for="sdg-goal">SDG Goal (1-17)</label>
+                        <select id="sdg-goal">
+                            <option value="">Select SDG Goal...</option>
+                            <option value="1">1. No Poverty</option>
+                            <option value="2">2. Zero Hunger</option>
+                            <option value="3">3. Good Health & Well-being</option>
+                            <option value="4">4. Quality Education</option>
+                            <option value="5">5. Gender Equality</option>
+                            <option value="6">6. Clean Water & Sanitation</option>
+                            <option value="7">7. Affordable Clean Energy</option>
+                            <option value="8">8. Decent Work & Economic Growth</option>
+                            <option value="9">9. Industry, Innovation & Infrastructure</option>
+                            <option value="10">10. Reduced Inequalities</option>
+                            <option value="11">11. Sustainable Cities & Communities</option>
+                            <option value="12">12. Responsible Consumption</option>
+                            <option value="13">13. Climate Action</option>
+                            <option value="14">14. Life Below Water</option>
+                            <option value="15">15. Life on Land</option>
+                            <option value="16">16. Peace, Justice & Strong Institutions</option>
+                            <option value="17">17. Partnerships for Goals</option>
+                        </select>
+                    </div><br>
+
+                    <div class="form-group">
+                        <label for="audience">Target Audience</label>
+                        <select id="audience">
+                            <option value="">Choose audience...</option>
+                            <option value="children">Children (Ages 6-12)</option>
+                            <option value="teens">Teenagers (Ages 13-18)</option>
+                            <option value="adults">Adults (General Public)</option>
+                            <option value="managers">General Managers</option>
+                            <option value="educators">Educators & Teachers</option>
+                            <option value="policymakers">Policy Makers</option>
+                        </select>
+                    </div><br>
+
+                    <div class="form-group">
+                        <label for="country"> Select Country</label>
+                        <select id="country">
+                            <option value="">Choose country...</option>
+                            <option value="china">🇨🇳 China</option>
+                            <option value="india">🇮🇳 India</option>
+                            <option value="usa">🇺🇸 United States</option>
+                            <option value="indonesia">🇮🇩 Indonesia</option>
+                            <option value="pakistan">🇵🇰 Pakistan</option>
+                            <option value="nigeria">🇳🇬 Nigeria</option>
+                            <option value="brazil">🇧🇷 Brazil</option>
+                            <option value="bangladesh">🇧🇩 Bangladesh</option>
+                            <option value="russia">🇷🇺 Russia</option>
+                            <option value="mexico">🇲🇽 Mexico</option>
+                        </select>
+                    </div><br>
+                </div>
+                <!-- Add this after the country form-group -->
+                <div class="form-group">
+                    <label for="format">Select Format</label>
+                    <select id="format">
+                        <option value="">Choose format...</option>
+                        <option value="A">A-(non-fiction)</option>
+                        <option value="Ba">Ba-(non-fiction)</option>
+                        <option value="Bb">Bb-(fiction)</option>
+                        <option value="C">C-(A + Ba + Bb)</option>
+                    </select>
+                </div>
+
+                <button class="generate-btn" onclick="generateEbook()">
+                    Generate SetBook
+                </button>
+
+                <div id="generated-result" class="result-section">
+                    <div class="result-content">
+                        <!-- Content will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+            <!-- Summary Section -->
+            <div id="summary-section" class="content-section" style="display:none; margin-top:20px;">
+                <h2 style="text-align:center; color:#0077be; margin-bottom:15px;"> Read Summary</h2>
+                <div id="summary-content" style="min-height:60px; text-align:center; color:#333;">
+                    <!-- AI summary will appear here -->
+                </div>
+                <!-- Add chat area below summary -->
+                <div id="chat-area" style="margin-top:20px; display:none;">
+                    <div id="chat-history"
+                        style="min-height:40px; margin-bottom:10px; text-align:left; background:#f8f9fa; border-radius:8px; padding:10px; border:1px solid #e0e0e0; max-height:250px; overflow-y:auto;">
+                    </div>
+                    <div style="display:flex; gap:8px;">
+                        <input id="chat-input" type="text" placeholder="Ask a follow-up question..."
+                            style="flex:1; padding:8px 12px; border-radius:8px; border:1.5px solid #0077be; font-size:15px;">
+                        <button id="send-chat-btn" class="generate-btn"
+                            style="padding:8px 18px; font-size:15px;">Send</button>
+                    </div>
+                </div>
+                <button id="generate-summary-btn" class="generate-btn" style="margin-top:15px;">Generate
+                    Summary</button>
+            </div>
+
+
+
+            <!-- Public Statistics Section -->
+            <div class="content-section">
+                <h2 style="text-align: center; color: #0077be; margin-bottom: 20px;">
+                    Italian Marine Environment & Waste Statistics
+                </h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">658</div>
+                        <div class="stat-label">Marine Protected Areas</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">70%</div>
+                        <div class="stat-label">Coastal Waste Reduction</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">8,500</div>
+                        <div class="stat-label">Marine Life Species</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">72%</div>
+                        <div class="stat-label">Sustainability Index</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- User Feedback Section -->
+            <div class="content-section">
+                <h2 style="text-align: center; color: #0077be; margin-bottom: 20px;">
+                    Leave a Review or Get Involved
+                </h2>
+                <p style="text-align: center; margin-bottom: 20px; color: #666;">
+                    Share your thoughts, suggestions, or join our global sustainability network
+                </p>
+
+                <form class="feedback-form" onsubmit="submitFeedback(event)">
+                    <input type="email" placeholder="Your email address" required>
+                    <textarea placeholder="Share your review, suggestion, or feedback about the PPPP Platform..."
+                        required></textarea>
+                    <button type="submit" class="submit-btn">Send Feedback</button>
+                </form>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="cta-section">
+                <h2 style="font-size: 36px; margin-bottom: 20px;"> Ready to Make an Impact?</h2>
+                <p style="font-size: 18px; margin-bottom: 30px;">Join thousands of changemakers working towards a
+                    sustainable future</p>
+                <a href="#" class="cta-btn"> Explore the PPPP Platform</a>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p style="font-size: 18px; margin-bottom: 15px;">© 2025 PPPP Alliance | Built for Impact</p>
+                <div class="social-icons">
+                    <a href="#" title="LinkedIn"></a>
+                    <a href="#" title="Twitter"></a>
+                    <a href="#" title="Facebook"></a>
+                    <a href="#" title="Instagram"></a>
+                    <a href="#" title="YouTube"></a>
+                </div>
+                <p style="margin-top: 15px;">
+                    <a href="#" style="color: #4CAF50; text-decoration: none;"> Contact Us</a> |
+                    <a href="#" style="color: #4CAF50; text-decoration: none;"> Privacy Policy</a> |
+                    <a href="#" style="color: #4CAF50; text-decoration: none;"> Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="type.js"></script>
+</body>
+
+</html>
